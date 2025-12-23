@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>结算页面</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>结算</h1>
+            <nav>
+                <a href="index.html">首页</a> |
+                <a href="cart.html">购物车</a> |
+                <a href="profile.html">个人中心</a>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="checkout-container">
+                <div class="checkout-section">
+                    <h2>订单详情</h2>
+                    <table class="order-table">
+                        <thead>
+                            <tr>
+                                <th>商品</th>
+                                <th>单价</th>
+                                <th>数量</th>
+                                <th>小计</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>时尚手表</td>
+                                <td>¥199.00</td>
+                                <td>1</td>
+                                <td>¥199.00</td>
+                            </tr>
+                            <tr>
+                                <td>无线耳机</td>
+                                <td>¥299.00</td>
+                                <td>2</td>
+                                <td>¥598.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    
+                    <div class="order-summary">
+                        <p>商品总价: ¥<span id="subtotal">797.00</span></p>
+                        <p>运费: ¥<span id="shipping">0.00</span></p>
+                        <p class="total">总计: ¥<span id="total">797.00</span></p>
+                    </div>
+                </div>
+                
+                <div class="checkout-section">
+                    <h2>收货地址</h2>
+                    <div class="address-info">
+                        <p><strong>收货人:</strong> 张三</p>
+                        <p><strong>联系电话:</strong> 13800138000</p>
+                        <p><strong>收货地址:</strong> 北京市朝阳区某某街道某某小区1号楼101室</p>
+                    </div>
+                    <button id="editAddress" class="btn-secondary">编辑地址</button>
+                </div>
+                
+                <div class="checkout-section">
+                    <h2>支付方式</h2>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="alipay" checked>
+                            <img src="img/【哲风壁纸】ins风-咖啡店.png" alt="支付宝" class="payment-icon">
+                            <span>支付宝</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="wechat">
+                            <img src="img/【哲风壁纸】ins风-咖啡店.png" alt="微信支付" class="payment-icon">
+                            <span>微信支付</span>
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="bank">
+                            <img src="img/【哲风壁纸】ins风-咖啡店.png" alt="银行卡" class="payment-icon">
+                            <span>银行卡</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="checkout-actions">
+                    <button id="confirmPayment" class="btn-primary">确认支付</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="JS/checkout.js"></script>
+</body>
+</html>

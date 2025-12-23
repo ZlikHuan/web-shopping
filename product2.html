@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>无线耳机 - 商品详情</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>商品详情</h1>
+            <nav>
+                <a href="index.html">首页</a> |
+                <a href="cart.html">购物车</a> |
+                <a href="profile.html">个人中心</a>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="product-detail-container">
+                <!-- 商品图片展示区域 -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="img/goods2.png" alt="无线耳机主图" id="mainImage">
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="img/goods2.png" alt="无线耳机缩略图1" class="thumbnail active" data-src="img/goods2.png">
+                        <img src="img/goods3.png" alt="无线耳机缩略图2" class="thumbnail" data-src="img/goods3.png">
+                        <img src="img/goods4.png" alt="无线耳机缩略图3" class="thumbnail" data-src="img/goods4.png">
+                    </div>
+                </div>
+                
+                <!-- 商品信息区域 -->
+                <div class="product-info-detail">
+                    <h2>无线蓝牙耳机</h2>
+                    <p class="product-id">商品编号: WT-2023002</p>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="rating-count">(128条评论)</span>
+                    </div>
+                    <p class="price">¥299.00</p>
+                    <p class="original-price">¥399.00</p>
+                    <p class="sales">销量: 1234件</p>
+                    
+                    <div class="product-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">颜色:</span>
+                            <div class="spec-options">
+                                <span class="spec-option active" data-value="black">黑色</span>
+                                <span class="spec-option" data-value="white">白色</span>
+                                <span class="spec-option" data-value="blue">蓝色</span>
+                            </div>
+                        </div>
+                        
+                        <div class="spec-item">
+                            <span class="spec-label">数量:</span>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" id="decreaseQty">-</button>
+                                <input type="number" id="quantity" name="quantity" min="1" max="99" value="1">
+                                <button class="qty-btn" id="increaseQty">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button id="addToCart" class="btn-primary">加入购物车</button>
+                        <button id="buyNow" class="btn-secondary">立即购买</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 商品详情介绍 -->
+            <div class="product-description">
+                <h3>商品详情</h3>
+                <p>这款无线蓝牙耳机采用最新的蓝牙5.2技术，提供稳定高速的连接体验。内置高品质音频解码芯片，带来震撼的音质享受。</p>
+                
+                <h4>产品特点：</h4>
+                <ul>
+                    <li>主动降噪技术，沉浸式音乐体验</li>
+                    <li>续航时间长达30小时（含充电盒）</li>
+                    <li>人体工学设计，佩戴舒适稳固</li>
+                    <li>IPX5级防水，无惧汗水雨水</li>
+                    <li>触控操作，便捷控制音乐和通话</li>
+                    <li>支持语音助手，轻松唤醒Siri或小爱同学</li>
+                </ul>
+                
+                <h4>技术参数：</h4>
+                <table class="specs-table">
+                    <tr>
+                        <td>蓝牙版本</td>
+                        <td>5.2</td>
+                    </tr>
+                    <tr>
+                        <td>频率响应</td>
+                        <td>20Hz-20kHz</td>
+                    </tr>
+                    <tr>
+                        <td>阻抗</td>
+                        <td>32Ω</td>
+                    </tr>
+                    <tr>
+                        <td>充电时间</td>
+                        <td>约1.5小时</td>
+                    </tr>
+                    <tr>
+                        <td>耳机重量</td>
+                        <td>约5g</td>
+                    </tr>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="JS/product2.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人中心</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>个人中心</h1>
+            <nav>
+                <a href="index.html">首页</a> |
+                <a href="cart.html">购物车</a>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="profile-section">
+                <h2>个人信息</h2>
+                <div class="profile-info">
+                    <p><strong>用户名:</strong> <span id="username">张三</span></p>
+                    <p><strong>邮箱:</strong> <span id="email">zhangsan@example.com</span></p>
+                    <p><strong>注册时间:</strong> <span id="regDate">2023-01-01</span></p>
+                </div>
+            </div>
+            
+            <div class="orders-section">
+                <h2>我的订单</h2>
+                <table class="orders-table">
+                    <thead>
+                        <tr>
+                            <th>订单号</th>
+                            <th>商品</th>
+                            <th>金额</th>
+                            <th>状态</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orderList">
+                        <!-- 订单列表将通过JavaScript动态添加 -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="JS/profile.js"></script>
+</body>
+</html>
